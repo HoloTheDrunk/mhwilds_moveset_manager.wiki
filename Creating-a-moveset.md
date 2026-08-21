@@ -71,6 +71,8 @@ This has no functional value and is only meant for the people using your moveset
 # Swaps
 This is the meat and potatoes of the mod. Each swap is composed of 4 distinct parts: the swap id, the action to replace, the replacement actions and the modifiers.
 
+Modifiers get their own wiki page to keep things clean: [Modifiers](https://github.com/HoloTheDrunk/mhwilds_moveset_manager/wiki/Modifiers)
+
 ## Swap ID
 Has to be a number and is used by some modifiers. Multiple swaps can have the same ID, as it's not meant to be a unique identifier.
 
@@ -78,8 +80,3 @@ You can also use an underscore (`_`) if you don't want to bother because you don
 
 ## Actions
 The replaced and replacement action are both composed of an action category and index, and must be separated by a thick arrow (`=>`) for readability.
-
-## Modifiers
-Modifiers can be used to tweak the behavior of a swap or give it an additional special effect.
-
-Because the amount of modifiers will balloon up over time to allow for more customizable movesets, they get their own dedicated wiki page.
